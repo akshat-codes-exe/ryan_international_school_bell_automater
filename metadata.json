@@ -1,0 +1,6 @@
+{
+  "name": "School Bell Automator",
+  "description": "An Arduino-based school bell automation system with scheduled rings, period counting, and circuit visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
